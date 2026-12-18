@@ -1,10 +1,9 @@
 class Solution {
     public double myPow(double x, int n) {
-        long N = n; // Convert to long to handle Integer.MIN_VALUE case
-        if (N < 0) {
-            return 1.0 / fastPow(x, -N);
+        if (n < 0) {
+            return 1.0 / fastPow(x, -n);
         }
-        return fastPow(x, N);
+        return fastPow(x, n);
     }
 
     public double fastPow(double x, long n) {

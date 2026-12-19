@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0018-4sum](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0018-4sum/) | Medium |
 | [0053-maximum-subarray](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0075-sort-colors](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
@@ -15,11 +16,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0018-4sum](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0018-4sum/) | Medium |
 | [0075-sort-colors](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0018-4sum](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0018-4sum/) | Medium |
 | [0075-sort-colors](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0169-majority-element/) | Easy |

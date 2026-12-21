@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0136-single-number](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0169-majority-element/) | Easy |
+| [1920-build-array-from-permutation](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -86,4 +87,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1920-build-array-from-permutation](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 <!---LeetCode Topics End-->

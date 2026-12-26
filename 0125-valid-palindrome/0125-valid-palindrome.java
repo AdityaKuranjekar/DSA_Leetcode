@@ -1,27 +1,27 @@
 class Solution {
     public boolean isPalindrome(String s) {
-        String str = "";
-        
-        int pos = 0;
-        while (pos < s.length()) {
-            char ch = s.charAt(pos);
-            if((ch >= 'a' && ch <= 'z') || (ch >='A' && ch <= 'Z') || (ch >= '0' && ch <= '9')) {
-                str += Character.toLowerCase(ch);
-            }
-            pos++;
-        }
-
         int left = 0;
-        int right = str.length() - 1;
+        int right = s.length() - 1;
 
         while(left < right) {
-            if(str.charAt(left) != str.charAt(right)) {
+            char l = s.charAt(left);
+            char r = s.charAt(right);
+
+            if(!Character.isLetterOrDigit(l)) {
+                left++;
+                continue;
+            }
+            if(!Character.isLetterOrDigit(r)) {
+                right--;
+                continue;
+            }
+
+            if(Character.toLowerCase(l) != Character.toLowerCase(r)) {
                 return false;
             }
             left++;
             right--;
         }
-
         return true;
     }
 }

@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0088-merge-sorted-array](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0136-single-number](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0136-single-number/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0229-majority-element-ii/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
@@ -51,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |

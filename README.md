@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0136-single-number](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0229-majority-element-ii/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
@@ -39,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0075-sort-colors](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0242-valid-anagram/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -63,6 +65,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0169-majority-element](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0242-valid-anagram/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -73,10 +76,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0229-majority-element-ii/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/AdityaKuranjekar/DSA_Leetcode/tree/main/0229-majority-element-ii/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |

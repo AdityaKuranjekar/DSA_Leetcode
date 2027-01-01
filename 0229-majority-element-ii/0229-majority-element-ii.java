@@ -1,25 +1,47 @@
 class Solution {
     public List<Integer> majorityElement(int[] nums) {
-        int threshold = nums.length / 3;
-        Map<Integer, Integer> frequency = new TreeMap<>();
-        List<Integer> answer = new ArrayList<>();
+        int candidate1 = nums[0];
+        int candidate2 = nums[0];
+        int count1 = 0;
+        int count2 = 0;
  
-        // Store the final frequency of every distinct value.
         for (int value : nums) {
-            frequency.put(value, frequency.getOrDefault(value, 0) + 1);
+            if (value == candidate1) {
+                count1++;
+            } else if (value == candidate2) {
+                count2++;
+            } else if (count1 == 0) {
+                candidate1 = value;
+                count1 = 1;
+            } else if (count2 == 0) {
+                candidate2 = value;
+                count2 = 1;
+            } else {
+                count1--;
+                count2--;
+            }
         }
  
-        // Inspect each distinct value directly in ascending key order.
-        for (Map.Entry<Integer, Integer> entry : frequency.entrySet()) {
-            // Store the value when its final frequency crosses the threshold.
-            if (entry.getValue() > threshold) {
-                answer.add(entry.getKey());
+        int verified1 = 0;
+        int verified2 = 0;
+
+        for (int value : nums) {
+            if (value == candidate1) {
+                verified1++;
             }
+            else if (value == candidate2) {
+                verified2++;
+            }
+        }
  
-            // At most two distinct values can satisfy the condition.
-            if (answer.size() == 2) {
-                break;
-            }
+        int threshold = nums.length / 3;
+        List<Integer> answer = new ArrayList<>();
+
+        if (verified1 > threshold) {
+            answer.add(candidate1);
+        }
+        if (candidate2 != candidate1 && verified2 > threshold) {
+            answer.add(candidate2);
         }
  
         return answer;

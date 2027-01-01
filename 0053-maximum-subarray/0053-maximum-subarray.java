@@ -2,17 +2,12 @@ class Solution {
     public int maxSubArray(int[] nums) {
         int ms = Integer.MIN_VALUE;
         int cs = 0;
-        boolean flag = true;
-        for (int num : nums) {
-            if (num >= 0) {
-                flag = false;
-                break;
-            }
+        int e = nums[0];
+        for(int i = 1; i < nums.length; i++) {
+            e = Math.max(nums[i], e);
         }
-        if (flag == true) {
-            Arrays.sort(nums);
-            return nums[nums.length - 1];
-        }
+        if(e < 0) return e;
+
         for(int i = 0; i < nums.length; i++) {
             cs += nums[i];
             if(cs < 0) cs = 0;
